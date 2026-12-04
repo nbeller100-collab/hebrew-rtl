@@ -1,0 +1,5 @@
+{
+  "name": "hebrew-rtl",
+  "owner": { "name": "nbeller100-collab" },
+  "plugins": [{ "name": "hebrew-rtl", "source": "./" }]
+}

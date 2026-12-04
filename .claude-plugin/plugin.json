@@ -1,0 +1,1 @@
+{ "name": "hebrew-rtl", "version": "0.1.0", "license": "MIT", "description": "Auto right-to-left for Hebrew lines, with English words kept in place, plus cleaner mixed Hebrew/English writing" }
